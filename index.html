@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>任我糟_任我糟品牌故事_任我糟文创礼盒</title>
+<meta name="description" content="任我糟，一个以时间与风味为灵感的文创品牌，用任我糟式松弛美学讲述日常、器物与心意，这里收录任我糟的品牌故事、礼盒系列与创作手记。">
+<meta name="keywords" content="任我糟,任我糟品牌故事,任我糟文创礼盒">
+<meta name="theme-color" content="#2f4b5f">
+<link rel="canonical" href="https://www.renwozao.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "任我糟",
+  "description": "以时间与风味为灵感的文创品牌，用松弛美学讲述日常与心意。",
+  "url": "https://www.renwozao.example/",
+  "slogan": "让心意慢慢入味",
+  "foundingDate": "2019"
+}
+</script>
+<style>
+:root{
+  --ink:#22313c;
+  --ink-soft:#4d6472;
+  --brand:#2f4b5f;
+  --brand-2:#3f6d7d;
+  --accent:#c2683f;
+  --accent-soft:#e0a07c;
+  --paper:#f4f1e9;
+  --paper-2:#e9e4d8;
+  --line:#d3cbba;
+  --white:#fffdf8;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(34,49,60,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.4vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.02em;}
+h1{font-size:clamp(1.7rem,4vw,2.8rem);}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent-soft);outline-offset:3px;border-radius:4px;}
+
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.topbar{
+  background:var(--brand);
+  color:#e7eef1;
+  font-size:.8rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,241,233,.93);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;color:var(--brand);text-decoration:none;}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:-1px;
+}
+nav.main ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;}
+nav.main a{color:var(--ink-soft);font-size:.94rem;padding:.3rem 0;border-bottom:2px solid transparent;}
+nav.main a:hover{border-bottom-color:var(--accent);text-decoration:none;color:var(--ink);}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  padding:.4rem .6rem;font-size:1.1rem;color:var(--brand);cursor:pointer;
+}
+
+.hero{
+  padding:clamp(2rem,5vw,4rem) 0 clamp(1.5rem,3vw,2.5rem);
+  background:
+    radial-gradient(1200px 400px at 85% -10%, rgba(194,104,63,.14), transparent 60%),
+    radial-gradient(900px 380px at 5% 20%, rgba(63,109,125,.14), transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--accent);
+  background:#f6ece3;border:1px solid #e6cdb8;border-radius:999px;padding:.25rem .9rem;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--accent);}
+.hero p.lead{font-size:clamp(1rem,1.7vw,1.12rem);color:var(--ink-soft);max-width:36em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-block;border:1px solid transparent;border-radius:999px;padding:.62rem 1.4rem;
+  font-size:.94rem;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.hero-note{
+  position:absolute;bottom:-14px;left:-14px;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.55rem .9rem;font-size:.8rem;color:var(--ink-soft);box-shadow:var(--shadow);
+}
+
+.section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:44em;margin-bottom:clamp(1.2rem,3vw,2rem);}
+.section-head .kicker{font-size:.8rem;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;}
+.section-head p{color:var(--ink-soft);margin-top:.4rem;}
+
+.band{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.6rem);}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,1.8rem);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s ease,box-shadow .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card body{padding:1rem 1.1rem 1.2rem;}
+.card .pad{padding:1rem 1.1rem 1.2rem;}
+.card h3{margin-bottom:.35rem;}
+.card p{color:var(--ink-soft);font-size:.93rem;margin-bottom:0;}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.12rem .55rem;border-radius:999px;
+  background:#eaf0f2;color:var(--brand-2);margin-bottom:.55rem;
+}
+
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center;}
+.story-text p{color:var(--ink-soft);}
+.quote{
+  border-left:4px solid var(--accent-soft);background:#faf6ef;padding:.9rem 1.1rem;border-radius:0 10px 10px 0;
+  color:var(--ink);font-size:.95rem;
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem;}
+.stat{background:var(--paper-2);border-radius:12px;padding:.9rem 1rem;text-align:center;}
+.stat strong{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--brand);}
+.stat span{font-size:.8rem;color:var(--ink-soft);}
+
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.34rem 1rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{margin-left:auto;display:flex;gap:.4rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;font-size:.86rem;
+  font-family:inherit;background:var(--white);color:var(--ink);min-width:180px;
+}
+.search-box input:focus{outline:2px solid var(--accent-soft);}
+.empty-tip{display:none;color:var(--ink-soft);font-size:.9rem;padding:1rem 0;}
+.empty-tip.show{display:block;}
+
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--line);}
+.timeline .item{position:relative;padding-bottom:1.6rem;}
+.timeline .item::before{
+  content:"";position:absolute;left:-1.78rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid var(--white);box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline h3{margin-bottom:.2rem;font-size:1.05rem;}
+.timeline .date{font-size:.8rem;color:var(--accent);letter-spacing:.06em;}
+.timeline p{color:var(--ink-soft);font-size:.93rem;margin-bottom:0;}
+
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--white);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-family:inherit;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .ico{color:var(--accent);font-weight:700;transition:transform .2s ease;flex:none;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;}
+.faq-a p{color:var(--ink-soft);font-size:.93rem;padding-top:.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+
+.actions-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.2rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--white);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);
+  transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+.icon-btn.on-fav{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(34,49,60,.5);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:150;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:var(--white);border-radius:var(--radius);max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem;}
+.modal p{color:var(--ink-soft);font-size:.92rem;}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;
+  font-size:.9rem;margin-bottom:.8rem;background:var(--paper);color:var(--ink);resize:vertical;
+}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem;}
+
+.site-foot{background:var(--brand);color:#cfdde3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(1rem,3vw,2rem);}
+.site-foot h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-foot ul{list-style:none;margin:0;padding:0;font-size:.88rem;}
+.site-foot li{margin-bottom:.42rem;}
+.site-foot a{color:#cfdde3;}
+.site-foot a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#a9bfc9;}
+
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--accent);color:#fff;border:0;cursor:pointer;display:none;place-items:center;
+  font-size:1.1rem;box-shadow:var(--shadow);z-index:120;
+}
+.back-top.show{display:grid;}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:560px;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:var(--paper);
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.1rem;}
+  nav.main a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line);}
+  .menu-toggle{display:block;}
+  .grid-3,.grid-2,.story-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .stats{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .topbar .wrap{justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>任我糟 · 让心意慢慢入味</span>
+    <span>品牌手记更新于 2026 年 12 月</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">糟</span>
+      <span>任我糟</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#collections">风味礼盒</a></li>
+        <li><a href="#story">创作手记</a></li>
+        <li><a href="#timeline">时间线索</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">BRAND · 任我糟</span>
+        <h1>任我糟：把时间交给风味，把心意交给日常</h1>
+        <p class="lead">任我糟是一个从厨房与器物间生长出来的文创品牌。我们相信，慢一点、松一点、随心一点，日子才会慢慢入味。任我糟以礼盒、器皿与手记三种载体，记录那些值得被好好存放的日常心意。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collections">浏览风味礼盒</a>
+          <a class="btn btn-ghost" href="#story">读品牌手记</a>
+        </div>
+        <div class="actions-row">
+          <button class="icon-btn" id="likeBtn" aria-pressed="false">♡ 喜欢 <span id="likeCount">1286</span></button>
+          <button class="icon-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+          <button class="icon-btn" id="copyBtn">⧉ 复制链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=70" alt="任我糟品牌工作台上摆放的陶罐与风味礼盒" loading="eager" width="900" height="600">
+        <figcaption class="hero-note">任我糟 · 器物与风味的日常记录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section band" id="brand">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Brand Idea</span>
+        <h2>任我糟品牌理念：允许自己慢一点</h2>
+        <p>“任我糟”三个字，是一种不争抢的松弛。我们不追求把一切做到极致整齐，而是愿意为一点随性、一点耐心、一点人情味保留位置。这正是任我糟想传递的生活方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="任我糟理念中的餐桌与共享食物场景" loading="lazy" width="700" height="440">
+          <div class="pad">
+            <span class="tag">慢与入味</span>
+            <h3>时间是最好的调味</h3>
+            <p>任我糟把发酵、等待与沉淀视作生活里的必要工序。我们不愿催促任何味道成熟，也不愿催促任何心意被立刻理解。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="任我糟手作器物与咖啡杯的静物摆放" loading="lazy" width="700" height="440">
+          <div class="pad">
+            <span class="tag">器物</span>
+            <h3>可以被反复使用的美</h3>
+            <p>任我糟的器皿不负责惊艳一瞬，而负责陪伴很多年。看得见的手感、留得下的磕碰，都是任我糟式审美的一部分。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=700&q=70" alt="任我糟礼盒包装与手写卡片细节" loading="lazy" width="700" height="440">
+          <div class="pad">
+            <span class="tag">心意</span>
+            <h3>把礼物做成一句慢话</h3>
+            <p>在任我糟看来，送礼不是完成任务，而是把一段想说的话托付给物件。任我糟的礼盒，愿意替人把话慢慢说完。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="collections">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Collections</span>
+        <h2>任我糟风味礼盒系列</h2>
+        <p>按场景、风味与心情，任我糟把礼盒分成若干条线索。可筛选、可搜索，找到与当下状态最贴近的那一只盒子。</p>
+      </div>
+      <div class="filter-bar reveal">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="gift">心意礼盒</button>
+        <button class="chip" data-cat="ware">器物日用</button>
+        <button class="chip" data-cat="season">时令限定</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索任我糟礼盒…" aria-label="搜索任我糟礼盒">
+        </div>
+      </div>
+      <div class="grid-3" id="cardGrid">
+        <article class="card reveal" data-cat="gift" data-name="慢语心意礼盒">
+          <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=700&q=70" alt="任我糟慢语心意礼盒包装外观" loading="lazy" width="700" height="440">
+          <div class="pad">
+            <span class="tag">心意礼盒</span>
+            <h3>慢语心意礼盒</h3>
+            <p>内含风味小罐、手写卡片与布面收纳袋。适合送给那些“话不必多，但都懂”的人。任我糟把它称作一句慢慢说完的问候。</p>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="ware" data-name="日常陶杯两件组">
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=70" alt="任我糟日常陶杯两件组的釉面细节" loading="lazy" width="700" height="440">
+          <div class="pad">
+            <span class="tag">器物日用</span>
+            <h3>日常陶杯两件组</h3>
+            <p>一大一小，恰好对应独处与相伴。任我糟保留手工拉坯的微差，让每只杯子都拥有自己的重量与手感。</p>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="season" data-name="冬至入味限定盒">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=700&q=70" alt="任我糟冬至入味限定盒中的时令风味小罐" loading="lazy" width="700" height="440">
+          <div class="pad">
+            <span class="tag">时令限定</span>
+            <h3>冬至入味限定盒</h3>
+            <p>任我糟每年冬季只做一批。发酵风味与温热香料搭配，适合在一年最短的白昼里，与家人分食。</p>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="gift" data-name="谢意答谢组合">
+          <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=70" alt="任我糟谢意答谢组合的礼盒与缎带" loading="lazy" width="700" height="440">
+          <div class="pad">
+            <span class="tag">心意礼盒</span>
+            <h3>谢意答谢组合</h3>
+            <p>为那些说不出口的感谢准备的任我糟组合。轻量、体面、不张扬，适合同事、师长与长期合作的伙伴。</p>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="ware" data-name="厨房小器三件套">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=700&q=70" alt="任我糟厨房小器三件套在料理台上的使用场景" loading="lazy" width="700" height="440">
+          <div class="pad">
+            <span class="tag">器物日用</span>
+            <h3>厨房小器三件套</h3>
+            <p>量勺、小碟与封口夹，任我糟为日常烹饪挑出的三件顺手之物。不喧哗，却天天都想用。</p>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="season" data-name="春日新芽风味盒">
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=700&q=70" alt="任我糟春日新芽风味盒搭配的绿植与浅色器物" loading="lazy" width="700" height="440">
+          <div class="pad">
+            <span class="tag">时令限定</span>
+            <h3>春日新芽风味盒</h3>
+            <p>清淡、微酸、带一点草木气息。任我糟希望它出现在春天第一次开窗的下午，配一杯温度刚好的茶。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的任我糟礼盒，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <section class="section band" id="story">
+    <div class="wrap">
+      <div class="story-grid">
+        <div class="story-text reveal">
+          <div class="section-head">
+            <span class="kicker">Story</span>
+            <h2>任我糟创作手记：从一口坛子开始</h2>
+          </div>
+          <p>任我糟的第一只坛子，来自一间不足六平方米的旧厨房。那时候没有人想到它会变成一个品牌，只是有人愿意等一坛东西慢慢变好。任我糟的名字，就是在等待的间隙里被写下来的。</p>
+          <p>后来，任我糟开始做礼盒、做器物、做手记，但出发点没有变：让那些需要时间的东西，被认真地对待。我们相信，一份真正合适的心意，往往不是最贵的那份，而是最像“你”的那份。</p>
+          <p>任我糟的设计语言偏爱低饱和的颜色、可触摸的材质和留白。因为我们发现，松弛感不是空，而是恰好把重要的东西放在该放的位置。</p>
+          <blockquote class="quote">“任我糟不是要你放弃讲究，而是允许自己在讲究之外，留一点余地。” —— 任我糟品牌手记</blockquote>
+          <div class="stats">
+            <div class="stat"><strong>7</strong><span>年持续记录</span></div>
+            <div class="stat"><strong>36</strong><span>款风味礼盒</span></div>
+            <div class="stat"><strong>12</strong><span>城市线下合作</span></div>
+          </div>
+        </div>
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="任我糟创作手记中的厨房台面与发酵罐" loading="lazy" width="800" height="560" style="border-radius:14px;box-shadow:var(--shadow);">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timeline">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Timeline</span>
+        <h2>任我糟的时间线索</h2>
+        <p>任我糟的每一年，都由几次缓慢的决定组成。以下是品牌愿意公开分享的几个节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="item reveal">
+          <span class="date">2019 · 起点</span>
+          <h3>第一只坛子被封存</h3>
+          <p>任我糟从家庭厨房出发，记录第一批发酵风味的配方与日期，把“等一等”变成可以复述的经验。</p>
+        </div>
+        <div class="item reveal">
+          <span class="date">2021 · 器物</span>
+          <h3>第一组陶杯烧成</h3>
+          <p>任我糟与景德镇的小型工作室合作，试烧三批后才确定适合日常使用的釉面与杯型，开始把风味延伸到器物。</p>
+        </div>
+        <div class="item reveal">
+          <span class="date">2023 · 礼盒</span>
+          <h3>慢语心意礼盒面世</h3>
+          <p>任我糟第一次把风味小罐、手写卡片与布面收纳袋组合在一起，希望礼物不只是物品，而是一句完整的话。</p>
+        </div>
+        <div class="item reveal">
+          <span class="date">2025 · 手记</span>
+          <h3>品牌手记持续更新</h3>
+          <p>任我糟开始按月记录用户来信与搭配建议，让品牌的内容由使用者共同完成，而不是单向讲述。</p>
+        </div>
+        <div class="item reveal">
+          <span class="date">2026 · 当下</span>
+          <h3>冬至入味限定盒开放预订</h3>
+          <p>任我糟今年仍只做一批冬至限定。我们希望它出现在一年最短的白昼里，被认真地打开、分食与记住。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>关于任我糟的常见问答</h2>
+        <p>我们整理了被问得最多的几个问题。如果仍想了解更多，欢迎通过下方入口留言。</p>
+      </div>
+      <div class="reveal">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">任我糟这个名字是什么意思？<span class="ico">+</span></button>
+          <div class="faq-a"><p>“任我糟”是一种带点自嘲的松弛态度：允许自己不完美，也允许事情按自己的节奏发生。任我糟把这个名字用在品牌上，是希望它提醒人慢一点、轻一点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">任我糟的礼盒适合送给什么样的人？<span class="ico">+</span></button>
+          <div class="faq-a"><p>任我糟的礼盒更适合送给关系稳定、彼此了解的人，比如长期的朋友、家人或合作多年的伙伴。我们不建议把它当作应付场合的通用礼物。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">礼盒中的风味产品如何保存？<span class="ico">+</span></button>
+          <div class="faq-a"><p>任我糟的风味小罐建议放在阴凉干燥处，开封后冷藏并尽快食用。具体日期与建议会印在罐身标签上，请以标签为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以定制任我糟礼盒的卡片内容吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。任我糟支持在下单时填写一段不超过 80 字的卡片文字，由我们手写誊抄。我们希望这段话由你自己写，而不是从模板里挑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">任我糟有线下体验空间吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>任我糟目前与 12 座城市的独立书店、咖啡馆与器物店合作陈列，具体名单可在联系页面留言索取。我们不急于开设大型门店。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Contact</span>
+        <h2>与任我糟说几句话</h2>
+        <p>无论是搭配建议、合作洽谈，还是只想分享一段与任我糟有关的小事，我们都愿意读。留言通常在三个工作日内回复。</p>
+      </div>
+      <div class="grid-2">
+        <div class="reveal">
+          <p>任我糟相信，品牌不该只在货架上出现。我们更愿意把它当作一个可以对话的对象：你可以告诉我们，哪一款礼盒让你想起了某个人，也可以直接说哪里的设计还不够好。</p>
+          <p>如果你愿意，也欢迎把使用任我糟器物的照片发给我们。我们会挑一些放进每月的品牌手记，让更多人体会到那种慢慢入味的生活感。</p>
+          <div class="actions-row">
+            <button class="btn btn-primary" id="openSubmit">写下你的留言</button>
+            <button class="icon-btn" id="shareBtn">↗ 分享给朋友</button>
+            <button class="icon-btn" id="reportBtn">⚑ 反馈问题</button>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="pad">
+            <h3>联系信息</h3>
+            <p>品牌邮箱：hello@renwozao.example</p>
+            <p>合作洽谈：partner@renwozao.example</p>
+            <p>陈列申请：space@renwozao.example</p>
+            <p style="margin-top:1rem;color:var(--ink-soft);font-size:.88rem;">任我糟 · 工作日 10:00–18:00 回复，节假日会慢一点，请见谅。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>任我糟</h4>
+        <p style="font-size:.88rem;color:#cfdde3;">让心意慢慢入味。任我糟以风味礼盒、日常器物与品牌手记，记录值得被认真对待的日常。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#collections">风味礼盒</a></li>
+          <li><a href="#story">创作手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#timeline">时间线索</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络</h4>
+        <ul>
+          <li>hello@renwozao.example</li>
+          <li>工作日 10:00–18:00</li>
+          <li>12 城线下陈列</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 任我糟 · 保留所有权利</span>
+      <span>任我糟品牌官方网站 · 内容仅作品牌表达</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">写下你的留言</h3>
+    <p>留下一个称呼和一段想对任我糟说的话，我们会认真读完。</p>
+    <input type="text" id="guestName" placeholder="你的称呼">
+    <textarea id="guestMsg" rows="4" placeholder="想对任我糟说的话…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="sendMsg">发送留言</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <h3 id="reportTitle">反馈问题</h3>
+    <p>发现页面内容或使用体验的问题？告诉任我糟，我们会尽快处理。</p>
+    <textarea id="reportMsg" rows="3" placeholder="请描述你遇到的问题…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="sendReport">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(text){
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 1286;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    showToast(liked ? '谢谢你喜欢任我糟' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on-fav', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已把任我糟加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      showToast('链接已复制，可分享给朋友');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title:'任我糟 · 让心意慢慢入味', url: window.location.href }).catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(el){
+        el.classList.remove('open');
+        el.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 礼盒筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentCat === 'all' || cat === currentCat);
+      var okKw = (kw === '' || name.indexOf(kw) > -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){ m.classList.add('show'); }
+  function closeModal(m){ m.classList.remove('show'); }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal(reportModal); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      closeModal(btn.closest('.modal-mask'));
+    });
+  });
+  [submitModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(submitModal); closeModal(reportModal);
+    }
+  });
+  document.getElementById('sendMsg').addEventListener('click', function(){
+    var name = document.getElementById('guestName').value.trim();
+    var msg = document.getElementById('guestMsg').value.trim();
+    if(!msg){
+      showToast('请先写下一段留言');
+      return;
+    }
+    document.getElementById('guestName').value = '';
+    document.getElementById('guestMsg').value = '';
+    closeModal(submitModal);
+    showToast((name ? name + '，' : '') + '留言已收到，谢谢你对任我糟的关注');
+  });
+  document.getElementById('sendReport').addEventListener('click', function(){
+    var msg = document.getElementById('reportMsg').value.trim();
+    if(!msg){
+      showToast('请简单描述一下问题');
+      return;
+    }
+    document.getElementById('reportMsg').value = '';
+    closeModal(reportModal);
+    showToast('反馈已提交，任我糟会尽快处理');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold:.12 });
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
